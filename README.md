@@ -4,13 +4,13 @@ Included in the box:
 - 1x Circuit with Speaker
 - 5x coloured wires (colours may vary from pictured)
 
-![](images/image5.jpg)![](images/image1.jpg)
+![](Labelled.jpg)![](Wires.JPG)
 
 **Not** included:
 - 1x 9V Battery
-- Microphone
+- Condenser Microphone
 
-The basic voicebox functionality uses the wiring seen in the ppicture, with the connections as follows:
+The basic voicebox functionality uses the wiring seen in the picture, with the connections as follows:
 - Sig Out to Sig In
 - RM Out to Low-Pass In
 - Low-Pass Out to High-Pass In
@@ -35,7 +35,7 @@ block
 ```
 
 
-![](images/image7.jpg)
+![](Basic.JPG)
 
 Also included on the circuit board is a distortion module
 which is pictured with two possible wirings, *before* or
@@ -43,13 +43,11 @@ which is pictured with two possible wirings, *before* or
 
 This is pictured as either:
 - Wiring Sig Out to Dist In, then Dist Out to Sig In, before
-  continuing with the sequence above; or
+  continuing with the sequence above; ![](Dist-Before.jpg)
+
+  or
+  
 - Wiring RM Out to Dist In, then Dist Out to Low-Pass In, and otherwise following the sequence above.
 
-![](images/image8.jpg)
-
-![](images/image3.jpg)
-
-
-![](images/image6.jpg)
+![](Dist-After.jpg)
 
