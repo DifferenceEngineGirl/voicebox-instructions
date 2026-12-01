@@ -8,7 +8,7 @@ Included in the box:
 
 **Not** included:
 - 1x 9V Battery
-- Condenser Microphone
+- Condenser Microphone (such as Sujeetec Microphone Headset Discreet Headworn Earset Over Ear Mic for Portable Voice Amplifier, Ideal for Lectures - Beige https://www.amazon.co.uk/dp/B09877F8FF)
 
 The basic voicebox functionality uses the wiring seen in the picture, with the connections as follows:
 - Sig Out to Sig In
@@ -51,3 +51,5 @@ This is pictured as either:
 
 ![](Dist-After.jpg)
 
+
+Any questions, please contact Diff at diffsmodelsandmakes@gmail.com
