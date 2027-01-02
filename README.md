@@ -1,5 +1,42 @@
 # Voicebox
 
+## Assembly:
+
+Parts provided:
+- Circuit
+- 3D Printed Outer
+- 3D Printed Knob
+- Screws
+
+Needed:
+- Flathead Screwdriver
+- 9V battery
+- Microphone
+
+Instructions:
+
+1. Remove the nuts and washers from the microphone jack socket, the power switch, and the volume control.
+2. Remove the inner case from the outer case by pushing from the bottom.
+3. Slide the microphone jack socket into the angled hole in the back of the inner case and screw the nut back on to secure it.
+
+![](20261214_073531.jpg)
+
+4. Place the circuit board and speaker on top of their posts and secure with the flathead screws. (Note: The speaker isn't quite square so may need rotating until all four line up)
+5. Insert the switch in the centre hole below the red nodule, and secure with its nut.
+6. Insert the volume control into the remaining hole, lining up the locating feature with the indentation.
+
+![](20261214_073933.jpg)
+
+7. Place the washer on top and secure with the nut.
+8. Push the volume knob onto the volume control.
+9. If needed, wire up the circuit according to the wiring instructions below these.
+10. Place a 9V battery into the rectangular hollow to the right of the speaker and attach the battery connector.
+11. Reinsert the inner case into the outer case.
+12. Plug the microphone in, and enjoy!
+
+---
+## Wiring:
+
 Included in the box:
 - 1x Circuit with Speaker
 - 5x coloured wires (colours may vary from pictured)
